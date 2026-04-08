@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-hub-bg: #FAFAFA;
+  --color-hub-bg-dark: #111111;
+  --color-hub-text: #1A1A1A;
+  --color-hub-text-muted: #666666;
+  --color-hub-border: #E5E5E5;
+  --color-hub-accent: #FF6B35;
+
+  --color-good-lucky: #E8A838;
+  --color-bad-lucky: #8B0000;
+  --color-good-dog: #4A90D9;
+  --color-bad-dog: #CC0000;
+  --color-good-mom: #E88BBE;
+  --color-bad-mom: #7B2D8E;
+  --color-good-dad: #4A7C59;
+  --color-bad-dad: #2C3E6B;
+  --color-good-wife: #D4537E;
+  --color-bad-wife: #8B0000;
+  --color-good-hubby: #2E86C1;
+  --color-bad-hubby: #5C3D2E;
+  --color-good-nurse: #2ECC71;
+  --color-bad-nurse: #CC0000;
+  --color-good-teacher: #F5C542;
+  --color-bad-teacher: #2C3E50;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-hub-bg);
+  color: var(--color-hub-text);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-hub-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-hub-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-hub-text-muted);
+}
